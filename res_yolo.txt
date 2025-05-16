@@ -1516,3 +1516,34 @@ Confusion Matrix   : TP=90, FP=136, FN=109, TN=0
 Remark : good
 ===============================================================
 
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-16 18:35:31
+Model Used         : yolov8n.pt
+Image Size         : 192
+Camera Resolution  : (480, 360)
+Confidence Thresh  : 0.3
+Total Time (s)     : 28.63
+Total Frames       : 69
+
+--- FPS Stats ---
+Avg FPS            : 2.29
+Max FPS            : 2.42
+Min FPS            : 0.97
+
+--- Detection Confidence ---
+Avg Confidence     : 0.71
+Max Confidence     : 0.90
+Min Confidence     : 0.34
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 0.97
+Recall (Sensitivity): 0.57
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.56
+F1 Score           : 0.72
+Confusion Matrix   : TP=39, FP=1, FN=30, TN=0
+Remark : nahh
+===============================================================
+
