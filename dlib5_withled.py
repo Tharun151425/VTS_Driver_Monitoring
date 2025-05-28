@@ -120,12 +120,12 @@ try:
         # LED control
         if alert:
             led.on()
-            os.system(f'espeak "WAKE UP WAKE UP"')
+            os.system(f'espeak "WAKE UP')
         else:
             led.off()
         if looking:
             continue
-            # os.system(f'espeak "LOOK AT ME LOOK AT ME"')
+            # os.system(f'espeak "    LOOK AT ME"')
             
 
         # Display

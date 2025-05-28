@@ -17,10 +17,10 @@ log_filename = "res_yolo.txt"
 csv_file_path = "./res_yolo.csv"
 
 # === CONFIGURATION ===
-MODEL_NAME = "yolo11n.pt"  # Change to yolov8s.pt or yolov8n-seg.pt
-IMG_SIZE = 160
+MODEL_NAME = "./yolov8n.pt"  # Change to yolov8s.pt or yolov8n-seg.pt
+IMG_SIZE = 128
 CONF_THRESH = 0.3
-RESOLUTION = (416,312)
+RESOLUTION = (320,240)
 
 # === INIT ===
 model = YOLO(MODEL_NAME)

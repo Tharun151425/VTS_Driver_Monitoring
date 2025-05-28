@@ -370,3 +370,65 @@ Confusion Matrix   : TP=22, FP=2, FN=13, TN=0
 Remark : oka?
 ===============================================================
 
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-28 14:24:26
+Model Used         : ./yolov8n.pt
+Image Size         : 160
+Camera Resolution  : (416, 312)
+Confidence Thresh  : 0.3
+Total Time (s)     : 22.13
+Total Frames       : 73
+
+--- FPS Stats ---
+Avg FPS            : 3.12
+Max FPS            : 3.34
+Min FPS            : 1.08
+
+--- Detection Confidence ---
+Avg Confidence     : 0.69
+Max Confidence     : 0.93
+Min Confidence     : 0.35
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 0.65
+Recall (Sensitivity): 0.27
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.24
+F1 Score           : 0.38
+Confusion Matrix   : TP=20, FP=11, FN=53, TN=0
+Remark : okay
+===============================================================
+
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-28 14:27:02
+Model Used         : ./yolov8n.pt
+Image Size         : 128
+Camera Resolution  : (320, 240)
+Confidence Thresh  : 0.3
+Total Time (s)     : 34.67
+Total Frames       : 171
+
+--- FPS Stats ---
+Avg FPS            : 4.76
+Max FPS            : 5.01
+Min FPS            : 1.34
+
+--- Detection Confidence ---
+Avg Confidence     : 0.63
+Max Confidence     : 0.86
+Min Confidence     : 0.30
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 0.75
+Recall (Sensitivity): 0.71
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.57
+F1 Score           : 0.73
+Confusion Matrix   : TP=121, FP=41, FN=50, TN=0
+Remark : 5fps okay bro like nice
+===============================================================
+

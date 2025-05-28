@@ -10,7 +10,7 @@ picam2.preview_configuration.align()
 picam2.configure("preview")
 picam2.start()
 
-model = YOLO("best_bharath_harvest.pt")
+model = YOLO("yolov8n.pt")
 
 while True:
     # Capture a frame from the camera

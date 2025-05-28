@@ -10,11 +10,11 @@ def main():
     try:
         while True:
             if status:
-                speak("Driver awake")
+                speak("    Driver awake")
             else:
-                speak("Driver sleep")
+                speak("    Driver sleep")
             status = not status
-            time.sleep(5)
+            time.sleep(1)
 
     except KeyboardInterrupt:
         print("\nStopped by user.")
