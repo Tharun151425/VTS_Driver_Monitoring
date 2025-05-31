@@ -1392,3 +1392,189 @@ Confusion Matrix   : TP=83, FP=85, FN=0, TN=0
 Remark : crazyy acc but slowww
 ===============================================================
 
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-31 15:53:41
+Model Used         : yolov8n.pt
+Image Size         : 160
+Camera Resolution  : (480, 360)
+Confidence Thresh  : 0.3
+Total Time (s)     : 9.80
+Total Frames       : 200
+
+--- FPS Stats ---
+Avg FPS            : 16.01
+Max FPS            : 20.40
+Min FPS            : 0.71
+
+--- Detection Confidence ---
+Avg Confidence     : 0.66
+Max Confidence     : 0.83
+Min Confidence     : 0.31
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 1.00
+Recall (Sensitivity): 0.86
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.86
+F1 Score           : 0.93
+Confusion Matrix   : TP=172, FP=0, FN=27, TN=0
+Remark : nop wayyyy
+===============================================================
+
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-31 15:59:42
+Model Used         : yolov8n.pt
+Image Size         : 160
+Camera Resolution  : (416, 312)
+Confidence Thresh  : 0.3
+Total Time (s)     : 9.95
+Total Frames       : 200
+
+--- FPS Stats ---
+Avg FPS            : 15.61
+Max FPS            : 20.08
+Min FPS            : 0.67
+
+--- Detection Confidence ---
+Avg Confidence     : 0.51
+Max Confidence     : 0.73
+Min Confidence     : 0.30
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 0.99
+Recall (Sensitivity): 0.67
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.67
+F1 Score           : 0.80
+Confusion Matrix   : TP=133, FP=1, FN=66, TN=0
+Remark : ok\
+===============================================================
+
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-31 16:00:52
+Model Used         : yolov8n.pt
+Image Size         : 160
+Camera Resolution  : (416, 312)
+Confidence Thresh  : 0.3
+Total Time (s)     : 22.72
+Total Frames       : 500
+
+--- FPS Stats ---
+Avg FPS            : 19.16
+Max FPS            : 22.01
+Min FPS            : 0.69
+
+--- Detection Confidence ---
+Avg Confidence     : 0.49
+Max Confidence     : 0.92
+Min Confidence     : 0.30
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 0.95
+Recall (Sensitivity): 0.45
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.44
+F1 Score           : 0.61
+Confusion Matrix   : TP=226, FP=11, FN=273, TN=0
+Remark : damn
+===============================================================
+
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-31 16:02:13
+Model Used         : yolov8n.pt
+Image Size         : 128
+Camera Resolution  : (320, 240)
+Confidence Thresh  : 0.3
+Total Time (s)     : 11.80
+Total Frames       : 278
+
+--- FPS Stats ---
+Avg FPS            : 19.06
+Max FPS            : 23.57
+Min FPS            : 0.71
+
+--- Detection Confidence ---
+Avg Confidence     : 0.79
+Max Confidence     : 0.85
+Min Confidence     : 0.38
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 1.00
+Recall (Sensitivity): 1.00
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 1.00
+F1 Score           : 1.00
+Confusion Matrix   : TP=278, FP=0, FN=0, TN=0
+Remark : okay
+===============================================================
+
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-31 16:02:46
+Model Used         : yolov8n.pt
+Image Size         : 128
+Camera Resolution  : (320, 240)
+Confidence Thresh  : 0.3
+Total Time (s)     : 35.80
+Total Frames       : 1000
+
+--- FPS Stats ---
+Avg FPS            : 24.76
+Max FPS            : 27.93
+Min FPS            : 0.73
+
+--- Detection Confidence ---
+Avg Confidence     : 0.68
+Max Confidence     : 0.90
+Min Confidence     : 0.30
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 0.99
+Recall (Sensitivity): 0.61
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.61
+F1 Score           : 0.76
+Confusion Matrix   : TP=613, FP=7, FN=386, TN=0
+Remark : damnnnn
+===============================================================
+
+
+====================== YOLOv8 TEST SUMMARY ======================
+Timestamp          : 2025-05-31 16:05:32
+Model Used         : yolov8n.pt
+Image Size         : 128
+Camera Resolution  : (320, 240)
+Confidence Thresh  : 0.3
+Total Time (s)     : 38.60
+Total Frames       : 1000
+
+--- FPS Stats ---
+Avg FPS            : 21.65
+Max FPS            : 25.91
+Min FPS            : 0.68
+
+--- Detection Confidence ---
+Avg Confidence     : 0.56
+Max Confidence     : 0.88
+Min Confidence     : 0.30
+
+--- ML Performance Metrics (Simulated) ---
+Precision          : 0.79
+Recall (Sensitivity): 0.71
+Specificity        : 0.00
+NPV                : 0.00
+Accuracy           : 0.60
+F1 Score           : 0.75
+Confusion Matrix   : TP=714, FP=191, FN=285, TN=0
+Remark : damnnn
+===============================================================
+
