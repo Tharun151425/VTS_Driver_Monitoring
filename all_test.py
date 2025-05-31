@@ -18,9 +18,9 @@ csv_file_path = "./res_yolo.csv"
 
 # === CONFIGURATION ===
 MODEL_NAME = "yolov8n.pt"  # Change to yolov8s.pt or yolov8n-seg.pt
-IMG_SIZE = 128
+IMG_SIZE = 160
 CONF_THRESH = 0.3
-RESOLUTION = (320, 240)
+RESOLUTION = (480, 320) # Change to (640, 480) or (1280, 720) as needed
 
 # === INIT ===
 model = YOLO(MODEL_NAME)

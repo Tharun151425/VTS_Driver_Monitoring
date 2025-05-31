@@ -1,0 +1,4 @@
+picamera2/
+yolo*
+*.pt
+*.torchscript

@@ -2,4 +2,12 @@ ultralytics
 opencv-python
 numpy
 picamera2
-
+opencv-python
+numpy
+ultralytics
+pandas
+dlib
+mediapipe
+Pillow
+gpiozero
+tk
