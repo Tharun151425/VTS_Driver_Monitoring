@@ -182,8 +182,10 @@ def draw_overlay(frame, info, fps):
     draw.text((10, 160), f"MAR: {info['mar']:.2f}", fill=(255, 0, 0), font=font_medium)
     if info['sleeping']:
         draw.text((10, 190), "SLEEPING!", fill=(0, 0, 255), font=font_large)
+        print("SLEEPING!")
     if info['yawning']:
         draw.text((10, 220), "YAWNING!", fill=(0, 165, 255), font=font_large)
+        print("YAWNING!")
     # FPS on top right
     w, h = pil_image.size
     draw.text((w - 120, 10), f"FPS: {fps:.1f}", fill=(255, 255, 0), font=font_large)

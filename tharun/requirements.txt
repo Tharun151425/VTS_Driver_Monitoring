@@ -1,0 +1,6 @@
+mediapipe
+numpy
+picamera2
+Pillow
+gpiozero
+tk
